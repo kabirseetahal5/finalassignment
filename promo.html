@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pixel Haven - Promotion</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="promo.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h2><img src="asmt_imgs/ps5.png" width="170" alt="Playstation 5"/></h2>
+    <h2>Enter Your Information</h2>
+
+    <form id="orderForm">
+
+        <input type="text" id="firstName" placeholder="First Name">
+        <div id="firstNameError" class="error"></div>
+
+        <input type="text" id="lastName" placeholder="Last Name">
+        <div id="lastNameError" class="error"></div>
+
+        <input type="email" id="email" placeholder="Email Address">
+        <div id="emailError" class="error"></div>
+        
+        <p>If you purchased an item at the store you have DOUBLE the chance!!! If so, input what you purchsed.</p>
+
+        <select id="product">
+            <option value="">Select Product</option>
+            <option>Grand Theft Auto 6</option>
+            <option>Razer DeathAdder</option>
+            <option>Nintendo Switch II</option>
+            <option>Asus ROG Strix</option>
+        </select>
+        <div id="productError" class="error"></div>
+
+        <button type="submit">Submit</button>
+
+        <div id="successMsg" class="success">
+            ✅ Your promotion entry has been submitted successfully!
+        </div>
+
+    </form>
+</div>
+<script src="validate.js"></script>
+</body>
+</html>
